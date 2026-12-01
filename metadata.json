@@ -1,0 +1,10 @@
+{
+  "name": "LokSetu 181 — Grievance Root-Cause Intelligence",
+  "description": "Root-cause clustering, repeat-complaint prevention, bilingual Hindi/English NLP, geospatial hotspot analytics, and preventive intervention tracking for CM Helpline 181.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
